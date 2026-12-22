@@ -9,6 +9,11 @@
 </p>
 
 <p align="center">
+  <a href="https://straw-portal-lense.vercel.app"><strong>Try it now: straw-portal-lense.vercel.app</strong></a><br>
+  <sub>Best on a phone. Nothing to install.</sub>
+</p>
+
+<p align="center">
   <a href="https://github.com/kinjalk-jain/straw-portal-lense/stargazers"><img src="https://img.shields.io/github/stars/kinjalk-jain/straw-portal-lense?style=flat-square&labelColor=0b0a0d&color=ffd84a" alt="GitHub stars"></a>
   <img src="https://img.shields.io/github/package-json/dependency-version/kinjalk-jain/straw-portal-lense/react?style=flat-square&labelColor=0b0a0d&color=4aa3ff" alt="React version">
   <img src="https://img.shields.io/github/package-json/dependency-version/kinjalk-jain/straw-portal-lense/dev/vite?style=flat-square&labelColor=0b0a0d&color=ff6fa8" alt="Vite version">
@@ -17,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.webp" width="100%" alt="A straw portal gliding across a raccoon and changing colour as it stops on its face">
+  <a href="https://straw-portal-lense.vercel.app"><img src="docs/images/hero.webp" width="100%" alt="A straw portal gliding across a raccoon and changing colour as it stops on its face"></a>
 </p>
 
 <p align="center">
@@ -62,7 +67,7 @@ A real bundle is a bit of a mess, so this one is too. Each straw carries one sma
 
 <img src="docs/images/tag.webp" width="100%" alt="A finished story picture with Instagram's covered areas marked. The Peekastraw tag sits between them">
 
-Save a PNG for sharpness or a JPG for size. Once the app is hosted, the tag also shows its web address, so every story tells people where to find it.
+Save a PNG for sharpness or a JPG for size. On the live site, the tag also shows the web address, so every story tells people where to find it.
 
 ## Run it
 
